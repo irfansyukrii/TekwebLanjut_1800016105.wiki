@@ -4,7 +4,7 @@ sebelumnya catatan ini bersumber ata bereferensi dari dosen saya dengan link htt
 
 # 1. Pengantar
 
-0
+![](https://user-images.githubusercontent.com/62322848/79898515-94a20280-8435-11ea-99a5-636b1ed056da.PNG)
 
 
 Aplikasi yang akan kita buat adalah aplikasi buku alamat yang memenuhi fungsional dasar CRUD (Create, Read, Update, Delete) data.
@@ -13,7 +13,7 @@ Skema Aplikasi
 Skema aplikasi yang akan kita buat adalah seperti ditunjukkan pada gambar berikut ini:
 
 
-1
+![](https://user-images.githubusercontent.com/62322848/79898518-953a9900-8435-11ea-8f1c-de903c10921d.PNG)
 
 Aplikasi Buku Tamu tersimpan dalam perangkat lokal dan dijalankan melalui aplikasi browser yang tersedia (Chrome, Mozila, Safari). Aplikasi tersebut akan berkomunikasi dengan data yang tersedia pada server melalui aplikasi PHP.
 
@@ -35,7 +35,7 @@ Selanjutnya akan muncul pertanyaan Which stylesheet format would you like to use
 
 Tampilan proses pembuatan proyek baru adalah seperti gambar berikut ini:
 
-g2
+![](https://user-images.githubusercontent.com/62322848/79896779-fa40bf80-8432-11ea-9f25-0692ebc6cd40.png)
 
 Setelah terminal masuk kedalam folder aplikasi Angular tulislah perintah ng serve seperti pada gambar berikut:
 
