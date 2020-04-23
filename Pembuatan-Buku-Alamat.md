@@ -1,6 +1,34 @@
 
-sebelumnya catatan ini bersumber ata bereferensi dari dosen saya dengan link http://labs.ruang-ekspresi.id/materi/codestory-buku-alamat-angular-codeigniter/#18
+sebelumnya catatan ini bersumber atau bereferensi dari dosen saya dengan link http://labs.ruang-ekspresi.id/materi/codestory-buku-alamat-angular-codeigniter/#18
 
+**Sebelum masuk tutorial atau langkah-langkah pengerjaannya saya akan terlebih dahulu melihatkan atau menunjukkan hasil dari projek saya**
+
+### 1. Tambah Alamat
+
+![](https://user-images.githubusercontent.com/62322848/79896920-2e1be500-8433-11ea-907e-c12c8f50f5f2.png)
+
+hasilnya
+
+![](https://user-images.githubusercontent.com/62322848/79896934-307e3f00-8433-11ea-9a37-4746952b0734.png)
+
+### 2. Edit Alamat
+
+![](https://user-images.githubusercontent.com/62322848/79896940-32480280-8433-11ea-9287-8d4f88c3e1df.png)
+
+### 3. Detail Alamat
+
+![](https://user-images.githubusercontent.com/62322848/79896953-370cb680-8433-11ea-89d4-ec01f811ea25.png)
+
+### 4. Hapus Alamat
+
+![](https://user-images.githubusercontent.com/62322848/79896961-3aa03d80-8433-11ea-8ad2-1fc54e7ad5f8.png)
+
+hasilnya
+
+![](https://user-images.githubusercontent.com/62322848/79896913-2bb98b00-8433-11ea-86aa-dbe62ad65d83.png)
+
+***
+oke lets do it
 
 # 1. Pengantar
 
@@ -88,7 +116,7 @@ Modul komponen toolbar sudah dimasukkan pada tahap sebelum ini. Sekarang kita ak
 1. Tambahkan CSS pada file app.component.css dengan kode berikut ini:
 
 
-g11
+![](https://user-images.githubusercontent.com/62322848/80064073-6f121780-8561-11ea-921a-07616e6240b8.png)
 
 
 2. Tambahkan modul komponen Button pada app.module.ts
@@ -117,7 +145,7 @@ Card daftar alamat digunakan untuk menampilkan data alamat. Komponen yang duguna
 ## Membuat List Menu
 List menu merupakan komponen Material Desain untuk menampilkan daftar menu dalam tampilan popup yang muncul setelah sebuah tombol ditekan. Daftar menu yang akan kita tampilkan adalah DETAIL, EDIT, dan DELETE. Untuk lebih detail, lihat referensi pada https://material.angular.io/components/menu/examples.
 
-g17/no
+![](https://user-images.githubusercontent.com/62322848/80064060-6cafbd80-8561-11ea-98b0-59571547eeba.png)
 
 
 Desain yang akan dibuat adalah seperti pada gambar diatas. Tahap sebelumnya sudah memasukkan MatListModule kedalam app.module.ts. Maka untuk menambahkan menu pada list, kita tambahkan kode HTML pada file app.component.html yang sebelumnya sudah diberikan kode untuk menampilkan Card dan List. Tambahkan kode pada bagian berikut ini:
@@ -177,7 +205,7 @@ Perintah (click)="tambahAlamat() adalah trigger untuk memanggil fungsi tambahAla
 
 # 10. Dialog Detail Alamat
 
-g29
+![](https://user-images.githubusercontent.com/62322848/80064075-70434480-8561-11ea-91aa-0f775eace29c.png)
 
 Dialog detail alamat digunakan untuk menampilkan data alamat secara detail. Proses untuk membuat dialog detail alamat ini sama seperti saat membuat dialog tambah alamat. Perbedaannya hanyalah pada kode HTML pada dialog yang dibuat. Ikuti langkah berikut:
 
